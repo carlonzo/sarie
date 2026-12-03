@@ -7,7 +7,7 @@ okhttp = "5.5.1"
 # cronet-embedded -> cronet-bundled (cronet-embedded 500 is an empty alias).
 cronetApi = "500.1.0"
 cronetEmbedded = "500.1.0"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 agp = "9.5.3"
 junit = "4.13.2"
 asm = "9.11.1"
